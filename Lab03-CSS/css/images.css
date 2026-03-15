@@ -1,0 +1,32 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.image-card {
+  background: white;
+  padding: 14px;
+  border-radius: 18px;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.08);
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+.image-card:hover { transform: translateY(-8px); }
+.image-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.circle img { border-radius: 50%; object-position: center; }
+.shadow img { border: 4px solid white; box-shadow: 0 12px 22px rgba(0,0,0,0.18); }
+.filtered img { filter: grayscale(20%) contrast(120%) brightness(105%); }
+.overlay-card .overlay {
+  position: absolute;
+  inset: auto 14px 14px 14px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 10px;
+  border-radius: 12px;
+}

@@ -1,0 +1,39 @@
+.bg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.bg-card {
+  min-height: 180px;
+  border-radius: 18px;
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: end;
+  font-weight: bold;
+  background-size: cover;
+  background-position: center;
+}
+
+.solid { background: #2563eb; }
+.pattern {
+  color: #111827;
+  background-image:
+    radial-gradient(circle, #94a3b8 8%, transparent 9%),
+    radial-gradient(circle, #cbd5e1 8%, transparent 9%);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  background-color: #f8fafc;
+}
+.linear { background: linear-gradient(135deg, #7c3aed, #2563eb); }
+.radial { background: radial-gradient(circle, #f59e0b, #b91c1c); }
+.multi {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url('../images/bg1.jpg');
+}
+.blend {
+  background-image: linear-gradient(45deg, #06b6d4, #f43f5e), url('../images/bg2.jpg');
+  background-blend-mode: multiply;
+}

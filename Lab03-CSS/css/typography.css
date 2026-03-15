@@ -1,0 +1,17 @@
+.font-one { font-family: 'Poppins', sans-serif; }
+.font-two { font-family: 'Playfair Display', serif; font-size: 2rem; }
+.font-three { font-family: 'Roboto Mono', monospace; }
+
+.size-px { font-size: 24px; }
+.size-em { font-size: 1.5em; }
+.size-rem { font-size: 1.5rem; }
+.size-percent { font-size: 120%; }
+
+.left { text-align: left; }
+.center { text-align: center; }
+.right { text-align: right; }
+.decorated { text-decoration: underline wavy #2563eb; }
+.transform { text-transform: uppercase; letter-spacing: 4px; }
+.shadow-text { text-shadow: 2px 2px 6px rgba(0,0,0,0.35); }
+
+.box p { line-height: 1.9; word-spacing: 5px; }

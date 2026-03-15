@@ -1,0 +1,28 @@
+p { color: #334155; }
+.highlight { color: #b91c1c; font-weight: bold; }
+#special-text { background: #dbeafe; padding: 8px; }
+* { scroll-behavior: smooth; }
+
+input[type] { border: 2px solid #cbd5e1; padding: 8px; margin: 6px 0; display: block; }
+input[type="email"] { background: #ecfeff; }
+a[href*="profile"] { color: #7c3aed; font-weight: bold; }
+
+.parent p { color: #2563eb; }
+.parent > p { font-weight: bold; }
+h3 + p { background: #fef3c7; padding: 8px; }
+span ~ p { border-left: 4px solid #10b981; padding-left: 10px; }
+
+a:hover { color: #dc2626; }
+input:focus { outline: 3px solid #93c5fd; }
+input:checked { accent-color: #16a34a; }
+button:disabled { opacity: 0.5; }
+.list li:first-child { color: #16a34a; }
+.list li:last-child { color: #dc2626; }
+.list li:nth-child(2) { font-weight: bold; }
+.list li:empty { background: #f1f5f9; height: 20px; }
+.list li:not(:first-child) { margin-top: 6px; }
+
+.quote::before { content: "“"; font-size: 30px; color: #7c3aed; }
+.quote::after { content: "”"; font-size: 30px; color: #7c3aed; }
+.quote::first-letter { font-size: 28px; font-weight: bold; }
+.quote::selection { background: black; color: white; }

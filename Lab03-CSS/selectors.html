@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selectors Practice</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/selectors.css">
+  <style>
+    .internal-demo { color: darkblue; font-style: italic; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1 id="main-title">Task 1: CSS Selectors Practice</h1>
+    <p class="internal-demo">This paragraph uses internal CSS.</p>
+    <p style="background: #fff3cd; padding: 10px; border-left: 4px solid #f59e0b;">This paragraph uses inline CSS.</p>
+
+    <section class="box">
+      <h2>Basic Selectors</h2>
+      <p>Element selector example</p>
+      <p class="highlight">Class selector example</p>
+      <p id="special-text">ID selector example</p>
+      <div class="universal-demo">Universal selector affects everything.</div>
+    </section>
+
+    <section class="box attributes">
+      <h2>Attribute Selectors</h2>
+      <input type="text" placeholder="Text input">
+      <input type="email" placeholder="Email input">
+      <a href="https://example.com" target="_blank">External link</a>
+      <a href="profile-page.html" data-role="profile">Profile link</a>
+    </section>
+
+    <section class="box combinators">
+      <h2>Combinators</h2>
+      <div class="parent">
+        <p>Descendant selector</p>
+        <div>
+          <p>Child and descendant test</p>
+        </div>
+      </div>
+      <h3>Heading for adjacent sibling</h3>
+      <p>Adjacent sibling paragraph</p>
+      <p>Another paragraph</p>
+      <span>General sibling source</span>
+      <p>General sibling target</p>
+    </section>
+
+    <section class="box pseudo">
+      <h2>Pseudo-classes and Pseudo-elements</h2>
+      <ul class="list">
+        <li>First child</li>
+        <li>Second child</li>
+        <li>Third child</li>
+        <li></li>
+      </ul>
+      <input type="checkbox" checked> Checked checkbox
+      <input type="text" placeholder="Focus on me">
+      <button disabled>Disabled Button</button>
+      <p class="quote">This paragraph demonstrates pseudo-elements.</p>
+    </section>
+  </div>
+</body>
+</html>

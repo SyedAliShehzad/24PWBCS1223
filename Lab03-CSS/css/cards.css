@@ -1,0 +1,23 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  padding-bottom: 18px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.product-card:hover { transform: translateY(-8px) scale(1.02); }
+.product-card img { width: 100%; height: 220px; object-fit: cover; }
+.product-card h2, .product-card p, .product-card button { margin: 14px 16px 0; }
+.product-card button {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+}

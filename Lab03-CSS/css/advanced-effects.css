@@ -1,0 +1,57 @@
+.gradient-text {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #7c3aed, #06b6d4, #f43f5e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.custom-check, .custom-radio {
+  display: block;
+  margin: 20px 0;
+  font-size: 1.1rem;
+}
+.custom-check input, .custom-radio input { display: none; }
+.custom-check span, .custom-radio span {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #2563eb;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.custom-radio span { border-radius: 50%; }
+.custom-check input:checked + span { background: #2563eb; }
+.custom-radio input:checked + span { background: #7c3aed; }
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #cbd5e1;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 24px 0;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.clipped-text {
+  font-size: 4rem;
+  font-weight: bold;
+  background: url('../images/bg2.jpg') center/cover no-repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 20px 0;
+}
+
+.complex-shadow {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow:
+    0 6px 12px rgba(0,0,0,0.08),
+    0 18px 30px rgba(0,0,0,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.8);
+  max-width: 320px;
+}
